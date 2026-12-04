@@ -33,7 +33,7 @@ export default function NameReveal() {
     <div className="nr-name"><h1>VIGNESH<em>PALANICHAMY.</em></h1><span className="nr-star nr-character"><Character kind="star"/></span><span className="nr-cool nr-character"><Character kind="cool"/></span></div>
     <svg className="nr-underline" viewBox="0 0 400 24" aria-hidden="true"><path d="M8 19Q211-8 390 13" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round"/></svg>
     <div className="nr-message"><h2>A little code.<br/>A lot of character.</h2><span className="nr-rocket nr-character"><Character kind="rocket"/></span></div>
-    <p className="nr-description">I build fast, useful web apps<br/>with thoughtful details<br className="nr-mobile-break"/> and a playful edge.</p>
+    <p className="nr-description">I build fast, useful web apps with thoughtful details and a playful edge.</p>
     <a className="nr-cta" href="#demo-work">Explore my work <span className="nr-arrow"><ArrowUpRight aria-hidden="true"/></span><span className="nr-hand nr-character"><Character kind="hand"/></span></a>
   </div>;
 }

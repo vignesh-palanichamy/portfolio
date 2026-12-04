@@ -147,3 +147,52 @@
 @media(max-width:650px){.cd-about-actions{flex-direction:column;align-items:flex-start;gap:18px}.cd-about-resume{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.cd-about-resume{transition:none}.cd-about-resume:hover{transform:rotate(-3deg)}}
 .cd-still .cd-about-resume{transition:none}.cd-still .cd-about-resume:hover{transform:rotate(-3deg)}
+
+.cd-nav > a,
+.cd-nav > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: clamp(14px, 2vw, 22px);
+  border: 1px solid #101010;
+  color: #101010;
+  background: #E6D5BD;
+}
+.cd-intro-actions .cd-scroll {
+  gap: 16px;
+  padding: 8px 9px 8px 20px;
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+.cd-scroll > svg {
+  box-sizing: content-box;
+  padding: 8px;
+  border-radius: 50%;
+  background: #101010;
+  color: #E6D5BD;
+}
+.cd-nav > :focus-visible,
+.cd-scroll:focus-visible,
+.nr-reveal .nr-cta:focus-visible {
+  outline: 3px solid #101010;
+  outline-offset: 4px;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cd-demo:not(.cd-still) .cd-scroll > svg { transition: translate .18s ease-out; }
+  .cd-demo:not(.cd-still) .cd-scroll:hover > svg { translate: 0 2px; }
+}
+
+/* Shared print-studio motion details. No new generated artwork. */
+.cd-about-notes>div{position:relative}
+.cd-about-notes>div::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#D5360C;transform:scaleX(var(--rule-progress,0));transform-origin:left;pointer-events:none}
+.cd-still .cd-about-notes>div::after{display:none}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.cd-demo:not(.cd-still) .cd-skill-card-top svg{transition:rotate .5s cubic-bezier(.2,.8,.2,1)}
+.cd-demo:not(.cd-still) .cd-skill-card:hover .cd-skill-card-top svg{rotate:-12deg}
+.cd-demo:not(.cd-still) .cd-skill-card h3{transition:translate .35s ease}
+.cd-demo:not(.cd-still) .cd-skill-card:hover h3{translate:4px 0}
+.cd-demo:not(.cd-still) .cd-about-photo{transition:box-shadow .35s ease}
+.cd-demo:not(.cd-still) .cd-about-photo:hover{box-shadow:15px 18px 0 #D5360C}
+}
+@media(prefers-reduced-motion:reduce){.cd-about-notes>div::after{display:none}}

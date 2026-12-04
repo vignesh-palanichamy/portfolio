@@ -56,3 +56,16 @@
  .nr-coder{width:70px;height:70px;top:-17px}
 }
 .cd-reveal.nr-reveal h1{margin:0}
+
+.nr-reveal p.nr-description {
+  max-width: 42ch;
+  padding-inline: 4px;
+  text-wrap: balance;
+}
+@media (max-width: 650px) and (min-height: 481px) {
+  .nr-reveal p.nr-description {
+    max-width: 35ch;
+    font-size: clamp(12px, 3.2vw, 14px);
+    line-height: 1.55;
+  }
+}
